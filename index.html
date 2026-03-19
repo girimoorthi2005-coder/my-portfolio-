@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theerthagiri | Frontend Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Theerthagiri — a passionate Frontend Developer crafting beautiful, responsive web experiences with HTML, CSS, JavaScript, and React.">
+    <meta name="keywords" content="Theerthagiri, Frontend Developer, Web Developer, Portfolio, HTML, CSS, JavaScript, React">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Animated background blobs -->
+    <div class="bg-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Particle canvas -->
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#home" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>TG<span class="logo-bracket"> /&gt;</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting reveal-up">Hello, I'm</p>
+                <h1 class="hero-name reveal-up">
+                    <span class="name-highlight">Theerthagiri</span>
+                </h1>
+                <div class="hero-title-wrapper reveal-up">
+                    <span class="hero-title-prefix">I'm a</span>
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="typing-cursor">|</span>
+                </div>
+                <p class="hero-description reveal-up">
+                    Passionate about transforming ideas into pixel-perfect, interactive digital experiences. I build modern, responsive websites that look stunning and perform beautifully.
+                </p>
+                <div class="hero-cta reveal-up">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-socials reveal-up">
+                    <a href="https://github.com/theerthagiri" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/theerthagiri" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="mailto:girimoorthi2005@email.com" class="social-link" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image reveal-up">
+                <div class="image-wrapper">
+                    <div class="image-glow"></div>
+                    <img src="photogrid.photocollagemaker.photoeditor.squarepic_2025114165735918.png" alt="Theerthagiri - Frontend Developer" id="profile-img">
+                    <div class="image-border-anim"></div>
+                </div>
+                <div class="floating-badge badge-1">
+                    <span class="badge-icon">🚀</span>
+                    <span class="badge-text">3+ Projects</span>
+                </div>
+                <div class="floating-badge badge-2">
+                    <span class="badge-icon">💡</span>
+                    <span class="badge-text">Creative Coder</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Get To Know</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image reveal-left">
+                    <div class="about-img-card">
+                        <img src="photogrid.photocollagemaker.photoeditor.squarepic_2025114165735918.png" alt="Theerthagiri working">
+                        <div class="experience-badge">
+                            <span class="exp-number">1+</span>
+                            <span class="exp-text">Year<br>Learning</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text reveal-right">
+                    <p class="about-description">
+                        I am a passionate <strong>Frontend Developer</strong> dedicated to learning modern web technologies. I specialize in building responsive, user-friendly websites using <strong>HTML, CSS, JavaScript,</strong> and <strong>React</strong>.
+                    </p>
+                    <p class="about-description">
+                        My journey in web development started with curiosity about how websites work, and it quickly turned into a deep passion. I love the creative process of turning designs into living, breathing web experiences.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Projects<br>Completed</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Technologies<br>Learned</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">Commits<br>Made</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Let's Talk</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <div class="section-container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">My Expertise</span>
+                <h2 class="section-title">Skills & Tools</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal-up" style="--delay: 0.1s">
+                    <div class="skill-icon" style="--accent: #E44D26">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.071-.757.541-6.029.098-1.063H6.248l.33 3.697h7.126l-.326 3.528H9.719l.33 3.697h4.128l-.391 4.159-2.27.617-2.258-.618-.146-1.638H5.789l.292 3.233L11.516 18l5.461-1.523.705-7.878H8.531z"/></svg>
+                    </div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar"><div class="skill-fill" style="--fill: 90%"></div></div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card reveal-up" style="--delay: 0.2s">
+                    <div class="skill-icon" style="--accent: #264DE4">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622h10.125l-.255 2.716h-6.89l.235 2.622h6.365l-.487 5.522-2.71.757-2.717-.752-.178-2.014h-2.59l.313 3.57 5.172 1.442 5.195-1.46.81-9.173H5.862l-.211-2.337h13.156l.218-2.462z"/></svg>
+                    </div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar"><div class="skill-fill" style="--fill: 85%"></div></div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-card reveal-up" style="--delay: 0.3s">
+                    <div class="skill-icon" style="--accent: #F7DF1E">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.405-.6-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar"><div class="skill-fill" style="--fill: 75%"></div></div>
+                    <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-card reveal-up" style="--delay: 0.4s">
+                    <div class="skill-icon" style="--accent: #61DAFB">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.31 0-.594.058-.837.166C4.723 2.165 4.243 3.96 4.77 6.355c-2.066.844-3.37 2.12-3.37 3.564 0 1.45 1.317 2.735 3.397 3.58-.524 2.38-.005 4.156 1.64 4.823.243.108.527.166.837.166 1.347 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.604 4.887 2.604.31 0 .594-.058.837-.166 1.645-.667 2.165-2.443 1.64-4.823 2.08-.845 3.396-2.13 3.396-3.58 0-1.446-1.305-2.72-3.37-3.565.524-2.38.005-4.155-1.64-4.822a1.98 1.98 0 0 0-.836-.166zM14.272 4.29c.28.145.524.39.724.724.67 1.116.882 2.793.535 4.683a23.91 23.91 0 0 0-2.994-.63 24.3 24.3 0 0 0-1.952-2.366c1.444-1.35 2.828-2.19 3.687-2.411zm-4.544 0c.859.22 2.243 1.06 3.687 2.411a24.3 24.3 0 0 0-1.952 2.365 23.93 23.93 0 0 0-2.994.631c-.347-1.89-.135-3.567.535-4.683.2-.334.444-.58.724-.724zM5.152 7.94c.41-.09.862-.145 1.344-.165a25.22 25.22 0 0 0 1.128 2.918 25.12 25.12 0 0 0-1.128 2.918c-1.653-.352-2.898-.942-3.304-1.612-.126-.21-.182-.443-.182-.696 0-.863.79-1.744 2.142-2.363zM6.69 14.093c-.482-.02-.934-.075-1.344-.165-1.352-.62-2.142-1.5-2.142-2.363 0-.254.056-.487.182-.697.406-.67 1.65-1.26 3.304-1.612a25.12 25.12 0 0 0 1.128 2.918 25.22 25.22 0 0 0-1.128 2.919zm3.038 5.618c-.859-.22-2.243-1.06-3.687-2.412a24.3 24.3 0 0 0 1.952-2.365 23.93 23.93 0 0 0 2.994-.631c.347 1.89.135 3.567-.535 4.683-.2.335-.444.58-.724.725zm4.544 0c-.28-.145-.524-.39-.724-.725-.67-1.116-.882-2.793-.535-4.683a23.93 23.93 0 0 0 2.994.631 24.3 24.3 0 0 0 1.952 2.365c-1.444 1.352-2.828 2.192-3.687 2.412zm3.688-6.018a25.22 25.22 0 0 0-1.128-2.918 25.12 25.12 0 0 0 1.128-2.918c1.653.352 2.898.942 3.304 1.612.126.21.182.443.182.697 0 .863-.79 1.744-2.142 2.363-.41.09-.862.145-1.344.165zM12 15.003c-1.656 0-3.001-1.346-3.001-3.003 0-1.656 1.345-3.001 3.001-3.001s3.001 1.345 3.001 3.001c0 1.657-1.345 3.003-3.001 3.003z"/></svg>
+                    </div>
+                    <h3>React</h3>
+                    <div class="skill-bar"><div class="skill-fill" style="--fill: 60%"></div></div>
+                    <span class="skill-percent">60%</span>
+                </div>
+                <div class="skill-card reveal-up" style="--delay: 0.5s">
+                    <div class="skill-icon" style="--accent: #F05032">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.66 2.66c.643-.22 1.386-.076 1.9.44.726.726.726 1.905 0 2.631-.726.726-1.905.726-2.631 0-.535-.535-.66-1.32-.381-1.975l-2.478-2.478v6.53c.174.087.335.2.475.34.726.726.726 1.905 0 2.63-.726.726-1.904.726-2.631 0-.726-.725-.726-1.904 0-2.63.168-.168.362-.3.57-.394V8.277a2.02 2.02 0 0 1-.57-.393c-.546-.546-.666-1.346-.361-2.005L7.592 3.112 .453 10.25c-.604.605-.604 1.584 0 2.19l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.604-.603.604-1.582-.003-2.187"/></svg>
+                    </div>
+                    <h3>Git</h3>
+                    <div class="skill-bar"><div class="skill-fill" style="--fill: 70%"></div></div>
+                    <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-card reveal-up" style="--delay: 0.6s">
+                    <div class="skill-icon" style="--accent: #8B5CF6">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <div class="skill-bar"><div class="skill-fill" style="--fill: 85%"></div></div>
+                    <span class="skill-percent">85%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="section-container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">What I've Built</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal-up" style="--delay: 0.1s">
+                    <div class="project-image">
+                        <img src="food_event.png" alt="Food Event Website">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Food Event project">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View source code">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <h3 class="project-title">Food Event Website</h3>
+                        <p class="project-desc">A beautifully designed food event website with warm, inviting aesthetics and responsive layouts.</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="--delay: 0.2s">
+                    <div class="project-image">
+                        <img src="perfumy.png" alt="Perfumy Website">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Perfumy project">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View source code">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <h3 class="project-title">Perfumy</h3>
+                        <p class="project-desc">A luxury perfume showcase page with elegant design and premium product presentation.</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="--delay: 0.3s">
+                    <div class="project-image">
+                        <img src="ben10.png" alt="Ben 10 Classic Website">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Ben 10 project">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View source code">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3 class="project-title">Ben 10 Classic</h3>
+                        <p class="project-desc">A fun, interactive fan page dedicated to the classic Ben 10 cartoon with vibrant visuals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info reveal-left">
+                    <p class="contact-text">
+                        I'm currently looking for new opportunities and collaborations. Whether you have a project, a question, or just want to say hello — my inbox is always open!
+                    </p>
+                    <div class="contact-cards">
+                        <a href="mailto:girimoorthi2005@email.com" class="contact-card" id="contact-email">
+                            <div class="contact-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>girimoorthi2005@email.com</p>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/theerthagiri" target="_blank" rel="noopener noreferrer" class="contact-card" id="contact-linkedin">
+                            <div class="contact-card-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/theerthagiri</p>
+                            </div>
+                        </a>
+                        <a href="https://github.com/theerthagiri" target="_blank" rel="noopener noreferrer" class="contact-card" id="contact-github">
+                            <div class="contact-card-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/theerthagiri</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form reveal-right" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="form-name" name="name" required placeholder=" ">
+                        <label for="form-name">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="form-email" name="email" required placeholder=" ">
+                        <label for="form-email">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="form-message" name="message" rows="5" required placeholder=" "></textarea>
+                        <label for="form-message">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <a href="#home" class="footer-logo">
+                <span class="logo-bracket">&lt;</span>TG<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/theerthagiri" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a href="https://linkedin.com/in/theerthagiri" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+                <a href="mailto:girimoorthi2005@email.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Theerthagiri. Crafted with ❤️ and lots of ☕</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
